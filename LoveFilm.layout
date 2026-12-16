@@ -1,0 +1,152 @@
+[
+    {
+        "caretX": 1,
+        "caretY": 1,
+        "filename": "D:/程序课大作业/2026904963/LoveFilm/Theme.cpp",
+        "focused": false,
+        "isOpen": true,
+        "leftChar": 1,
+        "order": 12,
+        "topLine": 1
+    },
+    {
+        "caretX": 11,
+        "caretY": 102,
+        "filename": "D:/程序课大作业/2026904963/LoveFilm/PlayerEngine.cpp",
+        "focused": false,
+        "isOpen": true,
+        "leftChar": 1,
+        "order": 11,
+        "topLine": 97
+    },
+    {
+        "caretX": 1,
+        "caretY": 1,
+        "filename": "D:/程序课大作业/2026904963/LoveFilm/Widgets.cpp",
+        "focused": false,
+        "isOpen": true,
+        "leftChar": 1,
+        "order": 13,
+        "topLine": 1
+    },
+    {
+        "caretX": 1,
+        "caretY": 1,
+        "filename": "D:/程序课大作业/2026904963/LoveFilm/Cards.cpp",
+        "focused": false,
+        "isOpen": true,
+        "leftChar": 1,
+        "order": 7,
+        "topLine": 283
+    },
+    {
+        "caretX": 21,
+        "caretY": 9,
+        "filename": "D:/程序课大作业/2026904963/LoveFilm/main.cpp",
+        "focused": false,
+        "isOpen": true,
+        "leftChar": 1,
+        "order": 14,
+        "topLine": 35
+    },
+    {
+        "caretX": 1,
+        "caretY": 1,
+        "filename": "D:/程序课大作业/2026904963/LoveFilm/Icons.cpp",
+        "focused": false,
+        "isOpen": true,
+        "leftChar": 1,
+        "order": 8,
+        "topLine": 430
+    },
+    {
+        "caretX": 1,
+        "caretY": 1,
+        "filename": "D:/程序课大作业/2026904963/LoveFilm/Models.h",
+        "focused": false,
+        "isOpen": true,
+        "leftChar": 1,
+        "order": 3,
+        "topLine": 1
+    },
+    {
+        "caretX": 1,
+        "caretY": 1,
+        "filename": "D:/程序课大作业/2026904963/LoveFilm/MainWindow.h",
+        "focused": false,
+        "isOpen": true,
+        "leftChar": 1,
+        "order": 2,
+        "topLine": 198
+    },
+    {
+        "caretX": 1,
+        "caretY": 1,
+        "filename": "D:/程序课大作业/2026904963/LoveFilm/Theme.h",
+        "focused": false,
+        "isOpen": true,
+        "leftChar": 1,
+        "order": 5,
+        "topLine": 1
+    },
+    {
+        "caretX": 2,
+        "caretY": 709,
+        "filename": "D:/程序课大作业/2026904963/LoveFilm/Models.cpp",
+        "focused": false,
+        "isOpen": true,
+        "leftChar": 1,
+        "order": 10,
+        "topLine": 709
+    },
+    {
+        "caretX": 1,
+        "caretY": 1,
+        "filename": "D:/程序课大作业/2026904963/LoveFilm/Icons.h",
+        "focused": false,
+        "isOpen": true,
+        "leftChar": 1,
+        "order": 1,
+        "topLine": 1
+    },
+    {
+        "caretX": 9,
+        "caretY": 32,
+        "filename": "D:/程序课大作业/2026904963/LoveFilm/Cards.h",
+        "focused": false,
+        "isOpen": true,
+        "leftChar": 1,
+        "order": 0,
+        "topLine": 22
+    },
+    {
+        "caretX": 1,
+        "caretY": 1,
+        "filename": "D:/程序课大作业/2026904963/LoveFilm/PlayerEngine.h",
+        "focused": false,
+        "isOpen": true,
+        "leftChar": 1,
+        "order": 4,
+        "topLine": 1
+    },
+    {
+        "caretX": 1,
+        "caretY": 1,
+        "filename": "D:/程序课大作业/2026904963/LoveFilm/Widgets.h",
+        "focused": false,
+        "isOpen": true,
+        "leftChar": 1,
+        "order": 6,
+        "topLine": 1
+    },
+    {
+        "caretX": 1,
+        "caretY": 1,
+        "filename": "D:/程序课大作业/2026904963/LoveFilm/MainWindow.cpp",
+        "focused": true,
+        "isOpen": true,
+        "leftChar": 1,
+        "order": 9,
+        "topLine": 1529
+    }
+]
